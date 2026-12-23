@@ -1,0 +1,53 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0; font-family: Arial, sans-serif; background: #f4f7fb;
+  color: #202b3c; line-height: 1.6;
+}
+header {
+  background: #102b46; color: white; padding: 17px 7%;
+  display: flex; justify-content: space-between; align-items: center;
+  flex-wrap: wrap; gap: 12px;
+}
+.logo { font-size: 22px; font-weight: bold; color: #ffcf5a; }
+nav { display: flex; flex-wrap: wrap; gap: 14px; }
+nav a { color: white; text-decoration: none; font-size: 14px; }
+nav a:hover { color: #ffcf5a; }
+.hero {
+  padding: 75px 8%; color: white;
+  background: linear-gradient(90deg, rgba(5,25,44,.92), rgba(5,25,44,.35)),
+  url('images/athletics.jpg') center/cover;
+}
+.hero h1 { font-size: clamp(30px, 5vw, 52px); margin: 0 0 12px; }
+.hero p { max-width: 620px; color: white; }
+main { max-width: 1050px; margin: auto; padding: 35px 7%; }
+h1, h2 { color: #15558a; }
+.hero h1 { color: white; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; }
+.card { background: white; border-radius: 10px; overflow: hidden; border: 1px solid #dce5ef; }
+.card img { width: 100%; height: 160px; object-fit: cover; display: block; }
+.card div { padding: 15px; }
+.page-banner { padding: 42px 7%; background: #dcecf8; }
+.page-banner h1 { margin: 0; }
+p, li { color: #42536a; }
+form { max-width: 600px; }
+label { display: block; margin-top: 14px; }
+input, textarea, select {
+  width: 100%; padding: 11px; margin-top: 5px; border: 1px solid #b8c8d8;
+  border-radius: 6px; background: white; color: #202b3c; font: inherit;
+}
+button, .button {
+  display: inline-block; margin-top: 16px; padding: 11px 20px;
+  background: #e6a928; color: #17283a; border: 0; border-radius: 6px;
+  font-weight: bold; text-decoration: none; cursor: pointer;
+}
+footer { text-align: center; padding: 20px; background: #102b46; color: #d7e4ef; }
+.note { background: #e5f1fa; padding: 14px; border-left: 4px solid #287db6; border-radius: 5px; }
+table { width: 100%; border-collapse: collapse; background: white; }
+th, td { border: 1px solid #b8c8d8; padding: 10px; text-align: left; }
+th { background: #102b46; color: white; }
+@media (max-width: 600px) {
+  header { display: block; }
+  nav { margin-top: 12px; gap: 10px; }
+  nav a { font-size: 13px; }
+  .hero { padding: 55px 7%; }
+}
